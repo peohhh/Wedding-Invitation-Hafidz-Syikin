@@ -673,3 +673,139 @@ img { display: block; max-width: 100%; }
   .gallery-controls { gap: 8px; }
   .slideshow-toggle { margin-left: 0; }
 }
+
+
+/* =================================
+   FAMILY CONTACT SECTION
+================================= */
+
+.family-contact-section {
+    max-width: 760px;
+    margin: 75px auto 20px;
+    text-align: center;
+}
+
+.family-contact-section .section-note {
+    max-width: 520px;
+    margin: 15px auto 30px;
+    line-height: 1.8;
+}
+
+.family-contact-card {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    text-align: left;
+    padding: 28px;
+    background: rgba(255, 255, 255, 0.55);
+    border: 1px solid rgba(170, 151, 111, 0.35);
+    border-radius: 8px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+}
+
+.contact-icon {
+    width: 55px;
+    height: 55px;
+    min-width: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #34382F;
+    color: #E6D4AD;
+    font-size: 25px;
+}
+
+.contact-information {
+    flex: 1;
+}
+
+.contact-information .eyebrow {
+    margin-bottom: 7px;
+}
+
+.contact-information h3 {
+    margin: 0 0 5px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px;
+    font-weight: 600;
+    color: #34382F;
+}
+
+.contact-information p:last-child {
+    margin: 0;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.contact-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.contact-button {
+    display: inline-block;
+    min-width: 125px;
+    padding: 11px 16px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    color: #34382F;
+    border: 1px solid #A9976F;
+    border-radius: 3px;
+    transition: 0.3s ease;
+}
+
+.contact-button:hover {
+    background: #34382F;
+    color: #E6D4AD;
+}
+
+.whatsapp-button {
+    background: #34382F;
+    color: #E6D4AD;
+}
+
+.whatsapp-button:hover {
+    background: #A9976F;
+    color: #fff;
+}
+
+.contact-note {
+    margin-top: 22px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-style: italic;
+    color: #8C8068;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+    .family-contact-section {
+        margin-top: 55px;
+    }
+
+    .family-contact-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px 18px;
+        gap: 15px;
+    }
+
+    .contact-actions {
+        width: 100%;
+        flex-direction: row;
+    }
+
+    .contact-button {
+        flex: 1;
+        min-width: 0;
+        padding: 12px 8px;
+        font-size: 9px;
+    }
+}
+

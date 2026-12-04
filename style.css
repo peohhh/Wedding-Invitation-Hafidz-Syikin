@@ -1,20 +1,20 @@
 /* ==========================================
    SYIKIN & HAFIDZ — WEDDING INVITATION
-   SAGE GREEN × CHAMPAGNE GOLD
+   DEEP OLIVE × CHAMPAGNE GOLD
    Clean stylesheet matching index.html
 ========================================== */
 
 :root {
-  --olive: #718572;
-  --olive-dark: #4D6252;
-  --olive-light: #879987;
+  --olive: #45483D;
+  --olive-dark: #34382F;
+  --olive-light: #55594C;
   --champagne: #E8D9B8;
-  --champagne-light: #F5EBD7;
-  --gold: #D2B77F;
-  --gold-dark: #B99A60;
-  --text: #F5EBD7;
-  --muted: #D8CBAE;
-  --border: rgba(232, 217, 184, .30);
+  --champagne-light: #F2E8D3;
+  --gold: #B99D65;
+  --gold-dark: #9C804D;
+  --text: #E8D9B8;
+  --muted: #C9B995;
+  --border: rgba(232, 217, 184, .28);
   --serif: "Cormorant Garamond", Georgia, serif;
   --sans: "Montserrat", Arial, sans-serif;
 }
@@ -144,7 +144,7 @@ img { display: block; max-width: 100%; }
   inset: 6% max(5%, calc((100% - 700px) / 2));
   z-index: 0;
   border: 1px solid var(--gold);
-  outline: 1px solid rgba(210,183,127,.25);
+  outline: 1px solid rgba(185,157,101,.25);
   outline-offset: 8px;
   pointer-events: none;
 }
@@ -241,7 +241,7 @@ img { display: block; max-width: 100%; }
   align-items: center;
   justify-content: center;
   border: 1px solid var(--gold);
-  background: rgba(77,98,82,.94);
+  background: rgba(52,56,47,.94);
   color: var(--champagne);
   font-size: 16px;
 }
@@ -293,7 +293,7 @@ img { display: block; max-width: 100%; }
 .countdown-section {
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
-  background: rgba(77,98,82,.38);
+  background: rgba(52,56,47,.38);
   text-align: center;
 }
 .countdown {
@@ -338,7 +338,7 @@ img { display: block; max-width: 100%; }
   min-width: 0;
   padding: 38px 25px;
   border: 1px solid var(--border);
-  background: rgba(77,98,82,.32);
+  background: rgba(52,56,47,.32);
   text-align: center;
 }
 .detail-icon { margin-bottom: 19px; color: var(--gold); font-size: 25px; }
@@ -445,7 +445,7 @@ img { display: block; max-width: 100%; }
   right: 14px;
   bottom: 14px;
   padding: 6px 8px;
-  background: rgba(77,98,82,.88);
+  background: rgba(52,56,47,.82);
   color: var(--champagne);
   font-size: 8px;
   letter-spacing: 1px;
@@ -615,7 +615,7 @@ img { display: block; max-width: 100%; }
   width: 44px;
   height: 44px;
   border: 1px solid rgba(232,217,184,.35);
-  background: rgba(77,98,82,.78);
+  background: rgba(52,56,47,.7);
   color: var(--champagne);
   font-size: 27px;
 }
@@ -679,6 +679,7 @@ img { display: block; max-width: 100%; }
    FAMILY CONTACT SECTION
 ================================= */
 
+
 .family-contact-section {
     max-width: 760px;
     margin: 75px auto 20px;
@@ -689,7 +690,7 @@ img { display: block; max-width: 100%; }
     max-width: 520px;
     margin: 15px auto 30px;
     line-height: 1.8;
-    color: #D8CBAE;
+    color: #34382F;
 }
 
 .family-contact-card {
@@ -698,8 +699,8 @@ img { display: block; max-width: 100%; }
     gap: 22px;
     text-align: left;
     padding: 28px;
-    background: #E8D9B8;
-    border: 1px solid #D2B77F;
+    background: #34382F;
+    border: 1px solid #E6D4AD;
     border-radius: 8px;
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
 }
@@ -712,8 +713,8 @@ img { display: block; max-width: 100%; }
     align-items: center;
     justify-content: center;
     border-radius: 50%;
-    background: #E8D9B8;
-    color: #4D6252;
+    background: #E6D4AD;
+    color: #34382F;
     font-size: 25px;
 }
 
@@ -723,7 +724,7 @@ img { display: block; max-width: 100%; }
 
 .contact-information .eyebrow {
     margin-bottom: 7px;
-    color: #4D6252;
+    color: #E6D4AD;
 }
 
 .contact-information h3 {
@@ -731,14 +732,14 @@ img { display: block; max-width: 100%; }
     font-family: 'Cormorant Garamond', serif;
     font-size: 27px;
     font-weight: 600;
-    color: #4D6252;
+    color: #E6D4AD;
 }
 
 .contact-information p:last-child {
     margin: 0;
     font-size: 13px;
     letter-spacing: 1px;
-    color: #4D6252;
+    color: #E6D4AD;
 }
 
 .contact-actions {
@@ -756,26 +757,26 @@ img { display: block; max-width: 100%; }
     font-size: 10px;
     font-weight: 600;
     letter-spacing: 1.5px;
-    color: #E8D9B8;
-    background: #4D6252;
-    border: 1px solid #4D6252;
+    color: #E6D4AD;
+    background: #34382F;
+    border: 1px solid #E6D4AD;
     border-radius: 3px;
     transition: 0.3s ease;
 }
 
 .contact-button:hover {
-    background: #4D6252;
-    color: #E8D9B8;
+    background: #E6D4AD;
+    color: #34382F;
 }
 
 .whatsapp-button {
-    background: #4D6252;
-    color: #E8D9B8;
+    background: #E6D4AD;
+    color: #34382F;
 }
 
 .whatsapp-button:hover {
-    background: #E8D9B8;
-    color: #4D6252;
+    background: #34382F;
+    color: #E6D4AD;
 }
 
 .contact-note {
@@ -783,7 +784,7 @@ img { display: block; max-width: 100%; }
     font-family: 'Cormorant Garamond', serif;
     font-size: 20px;
     font-style: italic;
-    color: #E8D9B8;
+    color: #34382F;
 }
 
 /* MOBILE RESPONSIVE */

@@ -1,7 +1,6 @@
 /* ==========================================
    SYIKIN & HAFIDZ — WEDDING INVITATION
    SAGE GREEN × CHAMPAGNE GOLD
-   Clean stylesheet matching index.html
 ========================================== */
 
 :root {
@@ -445,7 +444,7 @@ img { display: block; max-width: 100%; }
   right: 14px;
   bottom: 14px;
   padding: 6px 8px;
-  background: rgba(77,98,82,.88);
+  background: rgba(77,98,82,.82);
   color: var(--champagne);
   font-size: 8px;
   letter-spacing: 1px;
@@ -615,7 +614,7 @@ img { display: block; max-width: 100%; }
   width: 44px;
   height: 44px;
   border: 1px solid rgba(232,217,184,.35);
-  background: rgba(77,98,82,.78);
+  background: rgba(77,98,82,.7);
   color: var(--champagne);
   font-size: 27px;
 }
@@ -674,7 +673,6 @@ img { display: block; max-width: 100%; }
   .slideshow-toggle { margin-left: 0; }
 }
 
-
 /* =================================
    FAMILY CONTACT SECTION
 ================================= */
@@ -689,7 +687,7 @@ img { display: block; max-width: 100%; }
     max-width: 520px;
     margin: 15px auto 30px;
     line-height: 1.8;
-    color: #D8CBAE;
+    color: #4D6252;
 }
 
 .family-contact-card {
@@ -698,8 +696,8 @@ img { display: block; max-width: 100%; }
     gap: 22px;
     text-align: left;
     padding: 28px;
-    background: #E8D9B8;
-    border: 1px solid #D2B77F;
+    background: #4D6252;
+    border: 1px solid #E8D9B8;
     border-radius: 8px;
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
 }
@@ -723,7 +721,7 @@ img { display: block; max-width: 100%; }
 
 .contact-information .eyebrow {
     margin-bottom: 7px;
-    color: #4D6252;
+    color: #E8D9B8;
 }
 
 .contact-information h3 {
@@ -731,14 +729,14 @@ img { display: block; max-width: 100%; }
     font-family: 'Cormorant Garamond', serif;
     font-size: 27px;
     font-weight: 600;
-    color: #4D6252;
+    color: #E8D9B8;
 }
 
 .contact-information p:last-child {
     margin: 0;
     font-size: 13px;
     letter-spacing: 1px;
-    color: #4D6252;
+    color: #E8D9B8;
 }
 
 .contact-actions {
@@ -758,24 +756,24 @@ img { display: block; max-width: 100%; }
     letter-spacing: 1.5px;
     color: #E8D9B8;
     background: #4D6252;
-    border: 1px solid #4D6252;
+    border: 1px solid #E8D9B8;
     border-radius: 3px;
     transition: 0.3s ease;
 }
 
 .contact-button:hover {
-    background: #4D6252;
-    color: #E8D9B8;
+    background: #E8D9B8;
+    color: #4D6252;
 }
 
 .whatsapp-button {
-    background: #4D6252;
-    color: #E8D9B8;
+    background: #E8D9B8;
+    color: #4D6252;
 }
 
 .whatsapp-button:hover {
-    background: #E8D9B8;
-    color: #4D6252;
+    background: #4D6252;
+    color: #E8D9B8;
 }
 
 .contact-note {
@@ -783,11 +781,10 @@ img { display: block; max-width: 100%; }
     font-family: 'Cormorant Garamond', serif;
     font-size: 20px;
     font-style: italic;
-    color: #E8D9B8;
+    color: #4D6252;
 }
 
 /* MOBILE RESPONSIVE */
-
 @media (max-width: 600px) {
     .family-contact-section {
         margin-top: 55px;

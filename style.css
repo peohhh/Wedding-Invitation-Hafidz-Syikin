@@ -687,7 +687,9 @@ img { display: block; max-width: 100%; }
     max-width: 520px;
     margin: 15px auto 30px;
     line-height: 1.8;
-    color: #4D6252;
+    color: var(--muted);
+    font-family: var(--sans);
+    font-size: 11px;
 }
 
 .family-contact-card {
@@ -778,10 +780,11 @@ img { display: block; max-width: 100%; }
 
 .contact-note {
     margin-top: 22px;
-    font-family: 'Cormorant Garamond', serif;
+    font-family: var(--serif);
     font-size: 20px;
     font-style: italic;
-    color: #4D6252;
+    color: var(--muted);
+   
 }
 
 /* MOBILE RESPONSIVE */
